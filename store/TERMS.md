@@ -1,6 +1,6 @@
 # ApplyZen terms of use
 
-Last updated: 16 December 2026
+Last updated: 14 December 2026
 
 ApplyZen is a free browser extension developed by Akash Bhalshankar. By installing or using it you agree to these terms.
 

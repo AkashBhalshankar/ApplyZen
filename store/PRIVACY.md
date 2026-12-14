@@ -1,6 +1,6 @@
 # ApplyZen privacy policy
 
-Last updated: 16 December 2026
+Last updated: 14 December 2026
 
 ApplyZen is a free browser extension, developed and maintained by Akash Bhalshankar (the developer), that fills job application forms from a profile you keep on your own computer. You review every field and submit yourself. ApplyZen never submits an application.
 
