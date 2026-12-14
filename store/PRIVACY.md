@@ -22,4 +22,4 @@ Optional reminders about interviews and stale applications are created locally o
 You can edit or delete any data in Settings, export or erase your profile, or remove the extension to delete everything it stored.
 
 ## Contact
-Questions: akashavinash364@gmail.com
+Questions: akashbhalshankar07@gmail.com
