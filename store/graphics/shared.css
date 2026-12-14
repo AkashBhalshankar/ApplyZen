@@ -1,0 +1,15 @@
+*{box-sizing:border-box;margin:0;padding:0}
+:root{--bg:#F6F7FB;--ink:#1B1A2E;--mut:#6B6F85;--line:#E3E6F0;--card:#fff;--blue:#3B5BFF;--mint:#2BBF8A;--yel:#FFD23F;--coral:#FF6B5B;--violet:#7C4DFF}
+body{font-family:'Segoe UI',system-ui,sans-serif;color:var(--ink);background:var(--bg);background-image:radial-gradient(circle,rgba(27,26,46,.09) 1px,transparent 1.2px);background-size:22px 22px;overflow:hidden}
+.page{width:1280px;height:800px;padding:56px 64px;position:relative}
+h1{font-size:44px;line-height:1.1;font-weight:700;letter-spacing:-.02em}
+.sub{font-size:20px;color:var(--mut);margin-top:12px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:16px;box-shadow:0 8px 28px rgba(27,26,46,.08)}
+.field{height:44px;border:1px solid var(--line);border-radius:10px;background:#fff;display:flex;align-items:center;padding:0 14px;font-size:15px;position:relative}
+.lab{font-size:12px;color:var(--mut);margin:12px 0 5px;font-weight:600}
+.tick{position:absolute;right:10px;width:18px;height:18px;border-radius:50%;background:var(--mint);display:grid;place-items:center}
+.tick:after{content:'';width:5px;height:9px;border:solid #fff;border-width:0 2.5px 2.5px 0;transform:rotate(45deg) translate(-1px,-1px)}
+.tick.rev{background:var(--yel)}.tick.rev:after{border:0;content:'!';transform:none;color:var(--ink);font:700 12px sans-serif}
+.logo{width:56px;height:56px;border-radius:14px;background:var(--blue);display:grid;place-items:center}
+.pill{display:inline-flex;align-items:center;gap:8px;height:36px;padding:0 16px;border-radius:18px;background:#fff;border:1px solid var(--line);font-size:14px;font-weight:600}
+.cap{position:absolute;left:64px;top:44px}
